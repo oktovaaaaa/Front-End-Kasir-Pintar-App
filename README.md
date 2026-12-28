@@ -1,16 +1,20 @@
-# kasir_app
+# Katar
 
-A new Flutter project.
+A cashier app for food stalls and small shops. Katar is short for *Kasir Pintar*, Indonesian for "smart cashier". This repository holds the Flutter mobile app. The server is in [Back-End-Kasir-Pintar-App](https://github.com/oktovaaaaa/Back-End-Kasir-Pintar-App).
 
-## Getting Started
+![Katar](docs/cover.webp)
 
-This project is a starting point for a Flutter application.
+## How it works
 
-A few resources to get you started if this is your first Flutter project:
+1. **Add your products** with photos, prices, and categories.
+2. **Take an order.** Tap the items and check the cart.
+3. **Finish the sale**, or record it as *kasbon* when the customer pays later.
+4. **See how the day went:** sales, profit, best sellers, and unpaid kasbon.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+| From menu to checkout | Sales reports |
+| --- | --- |
+| ![Checkout](docs/checkout.webp) | ![Reports](docs/reports.webp) |
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Credits
+
+Group project by group 12, Institut Teknologi Del.
